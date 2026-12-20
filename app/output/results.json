@@ -1,0 +1,223 @@
+{
+  "expected_criterion": {
+    "selected": {
+      "n1": 0,
+      "n2": 2,
+      "purchase_cost": 3400.0,
+      "expected_cost": 4680.0,
+      "worst_case_cost": 7720.0,
+      "scenario_results": [
+        {
+          "scenario_name": "Низкий спрос",
+          "demand": 200.0,
+          "probability": 0.25,
+          "x1": 0.0,
+          "x2": 1.0,
+          "unserved_fraction": 0.0,
+          "unserved_demand": 0.0,
+          "electricity_cost": 160.0,
+          "penalty_cost": 0.0,
+          "operational_cost": 160.0,
+          "total_cost": 3560.0,
+          "iterations": 1
+        },
+        {
+          "scenario_name": "Нормальный спрос",
+          "demand": 400.0,
+          "probability": 0.5,
+          "x1": 0.0,
+          "x2": 1.0,
+          "unserved_fraction": 0.0,
+          "unserved_demand": 0.0,
+          "electricity_cost": 320.0,
+          "penalty_cost": 0.0,
+          "operational_cost": 320.0,
+          "total_cost": 3720.0,
+          "iterations": 1
+        },
+        {
+          "scenario_name": "Высокий спрос",
+          "demand": 600.0,
+          "probability": 0.25,
+          "x1": 0.0,
+          "x2": 0.6666666666666666,
+          "unserved_fraction": 0.33333333333333337,
+          "unserved_demand": 200.00000000000003,
+          "electricity_cost": 320.0,
+          "penalty_cost": 4000.0000000000005,
+          "operational_cost": 4320.0,
+          "total_cost": 7720.0,
+          "iterations": 2
+        }
+      ],
+      "feasible_budget": true,
+      "constraints_ok": true
+    },
+    "exact_exhaustive": {
+      "n1": 0,
+      "n2": 2,
+      "purchase_cost": 3400.0,
+      "expected_cost": 4680.0,
+      "worst_case_cost": 7720.0,
+      "scenario_results": [
+        {
+          "scenario_name": "Низкий спрос",
+          "demand": 200.0,
+          "probability": 0.25,
+          "x1": 0.0,
+          "x2": 1.0,
+          "unserved_fraction": 0.0,
+          "unserved_demand": 0.0,
+          "electricity_cost": 160.0,
+          "penalty_cost": 0.0,
+          "operational_cost": 160.0,
+          "total_cost": 3560.0,
+          "iterations": 1
+        },
+        {
+          "scenario_name": "Нормальный спрос",
+          "demand": 400.0,
+          "probability": 0.5,
+          "x1": 0.0,
+          "x2": 1.0,
+          "unserved_fraction": 0.0,
+          "unserved_demand": 0.0,
+          "electricity_cost": 320.0,
+          "penalty_cost": 0.0,
+          "operational_cost": 320.0,
+          "total_cost": 3720.0,
+          "iterations": 1
+        },
+        {
+          "scenario_name": "Высокий спрос",
+          "demand": 600.0,
+          "probability": 0.25,
+          "x1": 0.0,
+          "x2": 0.6666666666666666,
+          "unserved_fraction": 0.33333333333333337,
+          "unserved_demand": 200.00000000000003,
+          "electricity_cost": 320.0,
+          "penalty_cost": 4000.0000000000005,
+          "operational_cost": 4320.0,
+          "total_cost": 7720.0,
+          "iterations": 2
+        }
+      ],
+      "feasible_budget": true,
+      "constraints_ok": true
+    },
+    "runtime_sec": 0.014521397999999408,
+    "generations": 50
+  },
+  "guaranteed_criterion": {
+    "selected": {
+      "n1": 0,
+      "n2": 3,
+      "purchase_cost": 5100.0,
+      "expected_cost": 5420.0,
+      "worst_case_cost": 5580.0,
+      "scenario_results": [
+        {
+          "scenario_name": "Низкий спрос",
+          "demand": 200.0,
+          "probability": 0.25,
+          "x1": 0.0,
+          "x2": 1.0,
+          "unserved_fraction": 0.0,
+          "unserved_demand": 0.0,
+          "electricity_cost": 160.0,
+          "penalty_cost": 0.0,
+          "operational_cost": 160.0,
+          "total_cost": 5260.0,
+          "iterations": 1
+        },
+        {
+          "scenario_name": "Нормальный спрос",
+          "demand": 400.0,
+          "probability": 0.5,
+          "x1": 0.0,
+          "x2": 1.0,
+          "unserved_fraction": 0.0,
+          "unserved_demand": 0.0,
+          "electricity_cost": 320.0,
+          "penalty_cost": 0.0,
+          "operational_cost": 320.0,
+          "total_cost": 5420.0,
+          "iterations": 1
+        },
+        {
+          "scenario_name": "Высокий спрос",
+          "demand": 600.0,
+          "probability": 0.25,
+          "x1": 0.0,
+          "x2": 1.0,
+          "unserved_fraction": 0.0,
+          "unserved_demand": 0.0,
+          "electricity_cost": 480.0,
+          "penalty_cost": 0.0,
+          "operational_cost": 480.0,
+          "total_cost": 5580.0,
+          "iterations": 1
+        }
+      ],
+      "feasible_budget": true,
+      "constraints_ok": true
+    },
+    "exact_exhaustive": {
+      "n1": 0,
+      "n2": 3,
+      "purchase_cost": 5100.0,
+      "expected_cost": 5420.0,
+      "worst_case_cost": 5580.0,
+      "scenario_results": [
+        {
+          "scenario_name": "Низкий спрос",
+          "demand": 200.0,
+          "probability": 0.25,
+          "x1": 0.0,
+          "x2": 1.0,
+          "unserved_fraction": 0.0,
+          "unserved_demand": 0.0,
+          "electricity_cost": 160.0,
+          "penalty_cost": 0.0,
+          "operational_cost": 160.0,
+          "total_cost": 5260.0,
+          "iterations": 1
+        },
+        {
+          "scenario_name": "Нормальный спрос",
+          "demand": 400.0,
+          "probability": 0.5,
+          "x1": 0.0,
+          "x2": 1.0,
+          "unserved_fraction": 0.0,
+          "unserved_demand": 0.0,
+          "electricity_cost": 320.0,
+          "penalty_cost": 0.0,
+          "operational_cost": 320.0,
+          "total_cost": 5420.0,
+          "iterations": 1
+        },
+        {
+          "scenario_name": "Высокий спрос",
+          "demand": 600.0,
+          "probability": 0.25,
+          "x1": 0.0,
+          "x2": 1.0,
+          "unserved_fraction": 0.0,
+          "unserved_demand": 0.0,
+          "electricity_cost": 480.0,
+          "penalty_cost": 0.0,
+          "operational_cost": 480.0,
+          "total_cost": 5580.0,
+          "iterations": 1
+        }
+      ],
+      "feasible_budget": true,
+      "constraints_ok": true
+    },
+    "runtime_sec": 0.01578003299999864,
+    "generations": 50
+  },
+  "all_feasible_count": 21
+}
