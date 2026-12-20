@@ -1,0 +1,41 @@
+{
+  "servers": {
+    "A": {
+      "cost": 1000.0,
+      "capacity": 100.0,
+      "electricity_cost": 1.0
+    },
+    "B": {
+      "cost": 1700.0,
+      "capacity": 200.0,
+      "electricity_cost": 0.8
+    }
+  },
+  "budget": 7000.0,
+  "downtime_penalty": 20.0,
+  "scenarios": [
+    {
+      "name": "Низкий спрос",
+      "demand": 200.0,
+      "probability": 0.25
+    },
+    {
+      "name": "Нормальный спрос",
+      "demand": 400.0,
+      "probability": 0.5
+    },
+    {
+      "name": "Высокий спрос",
+      "demand": 600.0,
+      "probability": 0.25
+    }
+  ],
+  "ga_params": {
+    "population_size": 20,
+    "generations": 50,
+    "crossover_rate": 0.8,
+    "mutation_rate": 0.1,
+    "elitism": 1,
+    "seed": 42
+  }
+}
